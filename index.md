@@ -31,6 +31,24 @@ permalink: /
 
 <div class="publication">
   <div class="publication-image">
+    <img src="/images/SeeingVoices/teaser.png" alt="Seeing Voices">
+  </div>
+  <div class="publication-content">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2506.08279">Seeing Voices: Generating A-Roll Video from Audio with Mirage</a></h3>
+    <p class="publication-authors">Aditi Sundararaman, Amogh Adishesha, Andrew Jaegle, Dan Bigioi, Hyoung-Kyu Song, Jon Kyl, Justin Mao, Kevin Lan, Mojtaba Komeili, <strong>ShahRukh Athar</strong>, Sheila Babayan, Stanislau Beliasau, William Buchwalter</p>
+    <p class="publication-note"><em>Author list sorted by first name</em></p>
+    <p class="publication-venue">arXiv preprint arXiv:2506.08279, 2025</p>
+    <div class="publication-links">
+      <a href="https://arxiv.org/abs/2506.08279" class="btn">Paper</a>
+      <a href="https://arxiv.org/abs/2506.08279" class="btn">arXiv</a>
+      <a href="https://mirage.app/blog/seeing-voices" class="btn">Blog</a>
+      <a href="https://mirage.app/research/seeing-voices" class="btn">Research Page</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="publication-image">
     <img src="/images/Bridging/Teaser.png" alt="Bridging the Gap">
   </div>
   <div class="publication-content">
