@@ -1,21 +1,17 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
   {% include head.html %}
-
   <body>
-
     {% include header.html %}
 
-    <div class="page-content">
+    <main class="page-content">
       <div class="wrapper">
         {{ content }}
       </div>
-    </div>
+    </main>
 
     {% include footer.html %}
-  <script src="/js/jquery.min.js"></script>
-  {% include buttons.html %}
+    {% include video-modal.html %}
+    {% include video-modal-script.html %}
   </body>
-
 </html>

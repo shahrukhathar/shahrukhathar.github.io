@@ -1,0 +1,71 @@
+<script>
+(function() {
+  'use strict';
+
+  const modal = document.getElementById('video-modal');
+  const videoContainer = modal?.querySelector('.video-container');
+
+  if (!modal || !videoContainer) return;
+
+  // Open modal with video
+  function openVideoModal(videoSrc, posterSrc) {
+    // Create video element
+    const video = document.createElement('video');
+    video.src = videoSrc;
+    if (posterSrc) video.poster = posterSrc;
+    video.controls = true;
+    video.autoplay = true;
+    video.style.width = '100%';
+    video.style.maxHeight = '90vh';
+    video.setAttribute('playsinline', '');
+
+    videoContainer.innerHTML = '';
+    videoContainer.appendChild(video);
+
+    modal.setAttribute('aria-hidden', 'false');
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  // Close modal
+  function closeVideoModal() {
+    const video = videoContainer.querySelector('video');
+    if (video) {
+      video.pause();
+      video.src = '';
+    }
+    videoContainer.innerHTML = '';
+
+    modal.setAttribute('aria-hidden', 'true');
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Event delegation for modal triggers
+  document.addEventListener('click', function(e) {
+    // Close modal
+    if (e.target.dataset.closeModal !== undefined) {
+      closeVideoModal();
+      return;
+    }
+
+    // Open modal from trigger
+    const trigger = e.target.closest('[data-video-modal]');
+    if (trigger) {
+      e.preventDefault();
+      const videoSrc = trigger.dataset.videoSrc;
+      const posterSrc = trigger.dataset.videoPoster;
+      if (videoSrc) {
+        openVideoModal(videoSrc, posterSrc);
+      }
+    }
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && modal.classList.contains('active')) {
+      closeVideoModal();
+    }
+  });
+})();
+</script>
