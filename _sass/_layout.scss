@@ -180,6 +180,15 @@
   @media (max-width: 800px) {
     font-size: var(--font-size-3xl);
   }
+
+  // Constrain emoji/icon images to match title font height
+  img {
+    display: inline-block;
+    height: 1em;
+    width: auto;
+    vertical-align: baseline;
+    margin: 0 0.1em;
+  }
 }
 
 .post-content {
