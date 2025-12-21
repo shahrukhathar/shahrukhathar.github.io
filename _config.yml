@@ -31,3 +31,12 @@ markdown: kramdown
 future: true
 
 theme: jekyll-theme-midnight
+
+# Exclude from processing
+exclude:
+  - GITHUB_PAGES_COMPATIBILITY.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
