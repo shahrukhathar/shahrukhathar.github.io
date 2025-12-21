@@ -3,27 +3,30 @@
 ---
 @charset "utf-8";
 
-
+// Import modern fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap');
 
 // Our variables
-$base-font-family: "Tahoma", Helvetica, Arial, sans-serif;
-$base-font-size:   14px;
+$base-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+$heading-font-family: "Merriweather", Georgia, serif;
+$base-font-size:   16px;
 $base-font-weight: 400;
-$small-font-size:  $base-font-size * 0.875;
-$base-line-height: 1.5;
+$small-font-size:  14px;
+$base-line-height: 1.65;
 
-$spacing-unit:     30px; //was 30 px
+$spacing-unit:     40px;
 
-$text-color:       #111;
-$background-color: #fdfdfd;
-$brand-color:      #2a7ae2;
+$text-color:       #2d3748;
+$background-color: #ffffff;
+$brand-color:      #3b82f6;
+$link-color:       #2563eb;
 
-$grey-color:       #828282;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark:  darken($grey-color, 25%);
+$grey-color:       #6b7280;
+$grey-color-light: #e5e7eb;
+$grey-color-dark:  #374151;
 
 // Width of the content area
-$content-width:    900px; //was 800px
+$content-width:    900px;
 
 $on-palm:          600px;
 $on-laptop:        800px;
