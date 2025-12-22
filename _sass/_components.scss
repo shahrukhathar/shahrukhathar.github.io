@@ -139,8 +139,6 @@
 }
 
 .publication-image {
-  margin-top: 10%; // Offset to align with title position
-
   img {
     width: 100%;
     height: auto;
@@ -148,7 +146,7 @@
     box-shadow: var(--shadow-sm);
     transition: transform var(--transition-base), box-shadow var(--transition-base);
     display: block;
-    vertical-align: top; // Ensure no extra space below image
+    vertical-align: top;
 
     &:hover {
       transform: translateY(-2px);
@@ -161,15 +159,15 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
-  min-width: 0; // Fix text overflow in grid
+  min-width: 0;
 }
 
 .publication-title {
   font-size: var(--font-size-lg);
   font-weight: 600;
-  line-height: 1; // Set to 1 to eliminate extra space above/below text
-  margin: 0;
-  padding-bottom: 0.3em; // Add padding to compensate for tighter line-height
+  line-height: 1.3;
+  margin: 0 !important; // Override global h3 margin
+  padding-bottom: 0.5em;
 
   a {
     color: var(--color-text);
