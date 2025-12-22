@@ -139,8 +139,6 @@
 }
 
 .publication-image {
-  margin-top: 0.15em; // Align image top with title top
-
   img {
     width: 100%;
     height: auto;
@@ -148,6 +146,7 @@
     box-shadow: var(--shadow-sm);
     transition: transform var(--transition-base), box-shadow var(--transition-base);
     display: block;
+    vertical-align: top; // Ensure no extra space below image
 
     &:hover {
       transform: translateY(-2px);
@@ -166,8 +165,9 @@
 .publication-title {
   font-size: var(--font-size-lg);
   font-weight: 600;
-  line-height: 1.2;
+  line-height: 1; // Set to 1 to eliminate extra space above/below text
   margin: 0;
+  padding-bottom: 0.3em; // Add padding to compensate for tighter line-height
 
   a {
     color: var(--color-text);
