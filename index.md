@@ -11,7 +11,7 @@ permalink: /
   </div>
   <div class="profile-info">
     <h1 class="profile-name">ShahRukh Athar</h1>
-    <p class="profile-title">Member of Technical Staff at <a href="https://mirage.app">Mirage</a></p>
+    <p class="profile-title">Applied Scientist at Amazon Prime Video &amp; MGM Studios</p>
     <p class="profile-affiliation">Former Ph.D. Student, <a href="https://www.cs.stonybrook.edu/">Department of Computer Science</a><br><a href="https://www.stonybrook.edu/">Stony Brook University</a></p>
     <div class="profile-links">
       <a href="/assets/CV.pdf">CV</a> /
@@ -22,7 +22,7 @@ permalink: /
 </div>
 
 <div class="bio-section">
-  <p>I am a Member of Technical Staff at <a href="https://mirage.app">Mirage</a>. Before that, I was a Ph.D. student at <a href="https://www.cs.stonybrook.edu/">Stony Brook University</a> working under the supervision of <a href="https://www3.cs.stonybrook.edu/~samaras/">Prof. Dimitris Samaras</a>. My research interests lie in computer vision and machine learning. Prior to joining SBU, I did my Masters in Data Science at <a href="https://http://www.skoltech.ru/en">Skoltech</a> under the supervision of <a href="https://scholar.google.com/citations?hl=en&user=gYYVokYAAAAJ">Prof. Victor Lempitsky</a>.</p>
+  <p>I am an Applied Scientist at Amazon Prime Video &amp; MGM Studios. Before that, I was a Member of Technical Staff at <a href="https://mirage.app">Mirage</a>, where I worked on pre-training and post-training video and audio foundation models. Prior to Mirage, I was a Ph.D. student at <a href="https://www.cs.stonybrook.edu/">Stony Brook University</a> working under the supervision of <a href="https://www3.cs.stonybrook.edu/~samaras/">Prof. Dimitris Samaras</a>. My research interests lie in computer vision and machine learning. Prior to joining SBU, I did my Masters in Data Science at <a href="https://http://www.skoltech.ru/en">Skoltech</a> under the supervision of <a href="https://scholar.google.com/citations?hl=en&user=gYYVokYAAAAJ">Prof. Victor Lempitsky</a>.</p>
 </div>  
 
 
